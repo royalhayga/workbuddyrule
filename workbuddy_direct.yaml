@@ -9,3 +9,4 @@ payload:
   - DOMAIN-SUFFIX,work.weixin.qq.com
   - DOMAIN-SUFFIX,map.qq.com
   - DOMAIN-SUFFIX,galileotelemetry.tencent.com
+  - DOMAIN-SUFFIX,eo.dnse5.com
